@@ -1,0 +1,189 @@
+--Basic Query--
+[{
+  "name": "Samsung Galaxy S21 Ultra",
+  "price": 79999,
+  "stock": 150
+},
+{
+  "name": "Apple MacBook Pro 14-inch",
+  "price": 189999,
+  "stock": 75
+},
+{
+  "name": "Samsung 55-inch QLED TV",
+  "price": 64999,
+  "stock": 80
+},
+{
+  "name": "Levi's 511 Slim Fit Jeans",
+  "price": 3499,
+  "stock": 300
+},
+{
+  "name": "Nike Air Max 270 Sneakers",
+  "price": 12995,
+  "stock": 120
+},
+{
+  "name": "Adidas Originals T-Shirt",
+  "price": 1499,
+  "stock": 500
+},
+{
+  "name": "Puma RS-X Sneakers",
+  "price": 8999,
+  "stock": 250
+},
+{
+  "name": "Reebok Training Trackpants",
+  "price": 2299,
+  "stock": 400
+}]
+
+[{
+  "name": "Sony WH-1000XM5 Headphones",
+  "price": 29990,
+  "stock": 200
+},
+{
+  "name": "Dell 27-inch 4K Monitor",
+  "price": 32999,
+  "stock": 60
+},
+{
+  "name": "OnePlus Nord CE 3",
+  "price": 26999,
+  "stock": 180
+}]
+
+
+--Review Analysis--
+[{
+  "name": "Samsung Galaxy S21 Ultra",
+  "price": 79999,
+  "avgRating": 4.666666666666667
+},
+{
+  "name": "Apple MacBook Pro 14-inch",
+  "price": 189999,
+  "avgRating": 5
+},
+{
+  "name": "Sony WH-1000XM5 Headphones",
+  "price": 29990,
+  "avgRating": 4.666666666666667
+},
+{
+  "name": "Dell 27-inch 4K Monitor",
+  "price": 32999,
+  "avgRating": 4
+},
+{
+  "name": "OnePlus Nord CE 3",
+  "price": 26999,
+  "avgRating": 4
+},
+{
+  "name": "Samsung 55-inch QLED TV",
+  "price": 64999,
+  "avgRating": 4.5
+},
+{
+  "name": "Levi's 511 Slim Fit Jeans",
+  "price": 3499,
+  "avgRating": 4.666666666666667
+},
+{
+  "name": "Nike Air Max 270 Sneakers",
+  "price": 12995,
+  "avgRating": 4.5
+},
+{
+  "name": "Adidas Originals T-Shirt",
+  "price": 1499,
+  "avgRating": 4.333333333333333
+},
+{
+  "name": "Puma RS-X Sneakers",
+  "price": 8999,
+  "avgRating": 4.5
+},
+{
+  "name": "Reebok Training Trackpants",
+  "price": 2299,
+  "avgRating": 4.5
+}]
+
+--Update Operations--
+[{
+  "_id": {
+    "$oid": "695e63f7d217159156a8372f"
+  },
+  "product_id": "ELEC001",
+  "name": "Samsung Galaxy S21 Ultra",
+  "category": "Electronics",
+  "subcategory": "Smartphones",
+  "price": 79999,
+  "stock": 150,
+  "specifications": {
+    "brand": "Samsung",
+    "ram": "12GB",
+    "storage": "256GB",
+    "screen_size": "6.8 inches",
+    "processor": "Exynos 2100",
+    "battery": "5000mAh",
+    "camera": "108MP + 12MP + 10MP"
+  },
+  "reviews": [
+    {
+      "user_id": "U001",
+      "username": "TechGuru",
+      "rating": 5,
+      "comment": "Excellent phone with amazing camera quality!",
+      "date": "2024-01-15"
+    },
+    {
+      "user_id": "U012",
+      "username": "MobileUser",
+      "rating": 4,
+      "comment": "Great performance but a bit pricey.",
+      "date": "2024-02-10"
+    },
+    {
+      "user_id": "U023",
+      "username": "PhotoEnthusiast",
+      "rating": 5,
+      "comment": "Best camera phone I've ever used!",
+      "date": "2024-03-05"
+    },
+    {
+      "user": "U999",
+      "rating": 4,
+      "comment": "Good value",
+      "date": {
+        "$date": "2026-01-07T16:12:37.344Z"
+      }
+    }
+  ],
+  "tags": [
+    "flagship",
+    "5G",
+    "android",
+    "photography"
+  ],
+  "warranty_months": 12,
+  "created_at": "2023-12-01T10:00:00Z",
+  "updated_at": "2024-03-20T14:30:00Z"
+}]
+
+--Complex Aggregation--
+[{
+  "avg_price": 70830.83333333333,
+  "product_count": 6,
+  "category": "Electronics"
+},
+{
+  "avg_price": 5215,
+  "product_count": 6,
+  "category": "Fashion"
+}]
